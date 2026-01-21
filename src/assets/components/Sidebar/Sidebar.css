@@ -1,0 +1,87 @@
+.sidebar {
+    width: 260px;
+    background-color: #1a237e;
+    /* Dark Blue */
+    color: white;
+    height: 100vh;
+    padding: 1rem 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 0 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    padding: 0.8rem 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.2s;
+    font-size: 0.95rem;
+}
+
+.sidebar-menu li:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-menu li.active {
+    background-color: #ff9800;
+    /* Orange highlight for active/selected */
+    border-radius: 0 25px 25px 0;
+    width: 90%;
+}
+
+.menu-icon {
+    margin-right: 12px;
+    font-size: 1.1rem;
+}
+
+/* Submenu Styles */
+.has-submenu {
+    flex-direction: column;
+    align-items: flex-start !important;
+    padding: 0 !important;
+}
+
+.menu-item-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+}
+
+.arrow {
+    font-size: 0.8rem;
+    opacity: 0.7;
+}
+
+.submenu {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.submenu li {
+    padding-left: 3.5rem;
+    font-size: 0.85rem;
+    color: #e0e0e0;
+}
+
+.submenu li:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.05);
+}

@@ -1,0 +1,23 @@
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* whatever sits between header and footer */
+.app-layout > *:not(.app-footer):not(:first-child) {
+  flex: 1;
+}
+
+/* global footer, always at very bottom */
+.app-footer {
+  z-index: 0;
+  width: 100%;
+  text-align: center;
+  padding: 8px 0 10px;
+  font-size: 0.85rem;
+  color: #333;
+  background: rgba(255, 255, 255, 0.96);
+  border-top: 2px solid #FD752C;
+  border-bottom: 2px solid #FD752C;
+}

@@ -1,0 +1,244 @@
+.add-upload-page {
+    padding: 2rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.upload-header {
+    margin-bottom: 2rem;
+}
+
+.back-btn-styled {
+    background: none;
+    border: none;
+    color: #ff5722;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+
+.back-btn-styled:hover {
+    text-decoration: underline;
+}
+
+.upload-header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 0.25rem;
+}
+
+.upload-header p {
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+.upload-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2rem;
+}
+
+/* Common Card Style */
+.upload-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    margin-bottom: 2rem;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.card-subtitle {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-top: 0.25rem;
+    display: block;
+}
+
+/* Forms */
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #343a40;
+}
+
+.form-input,
+.form-select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #495057;
+    transition: border-color 0.2s;
+    background-color: #fcfcfc;
+}
+
+.form-input:focus,
+.form-select:focus {
+    outline: none;
+    border-color: #ff5722;
+    background-color: #fff;
+}
+
+/* Upload Area */
+.upload-area {
+    border: 2px dashed #dee2e6;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: center;
+    cursor: pointer;
+    background-color: #fafafa;
+    transition: all 0.2s;
+}
+
+.upload-area:hover {
+    border-color: #ff5722;
+    background-color: #fff3e0;
+}
+
+.upload-icon {
+    font-size: 2rem;
+    color: #adb5bd;
+    margin-bottom: 1rem;
+}
+
+/* Buttons */
+.btn-upload-primary {
+    width: 100%;
+    background-color: #ff5722;
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: background-color 0.2s;
+    margin-top: 1rem;
+}
+
+.btn-upload-primary:hover {
+    background-color: #f4511e;
+}
+
+.btn-minor {
+    background-color: #fff3e0;
+    color: #ff5722;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Timetable */
+.timetable-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.timetable-table th {
+    text-align: left;
+    color: #6c757d;
+    font-weight: 600;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #f0f0f0;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+}
+
+.timetable-table td {
+    padding: 1rem 0;
+    color: #1a1a1a;
+    border-bottom: 1px solid #f8f9fa;
+}
+
+/* Material List */
+.material-item {
+    display: flex;
+    align-items: flex-start;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.material-icon {
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    margin-top: 0.2rem;
+}
+
+.icon-pdf {
+    color: #ff5722;
+}
+
+.icon-video {
+    color: #ff9800;
+}
+
+.material-info {
+    flex: 1;
+}
+
+.material-name {
+    font-weight: 600;
+    color: #1a1a1a;
+    font-size: 0.95rem;
+    margin-bottom: 0.2rem;
+}
+
+.material-meta {
+    font-size: 0.8rem;
+    color: #6c757d;
+    line-height: 1.4;
+}
+
+.material-actions {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.action-icon {
+    color: #adb5bd;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.action-icon:hover {
+    color: #495057;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .upload-grid {
+        grid-template-columns: 1fr;
+    }
+}

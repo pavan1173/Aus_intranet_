@@ -1,0 +1,407 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Kanit", sans-serif;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: stretch;
+  padding: 24px 32px 28px;
+  gap: 28px;
+  width: 100%;
+  flex-wrap: nowrap;
+  background-image: url("../images/18129294.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  flex: 1;
+  z-index: 0;
+}
+
+
+
+.content::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.65);
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+/* ===== LEFT NAVIGATION (WHITE BASE, ORANGE ACCENT) ===== */
+.leftNavBar {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 260px;
+  min-width: 240px;
+  max-width: 280px;
+  background: #ffffff;
+  color: #1f2933;
+  border-radius: 16px;
+  padding: 20px 18px 18px;
+  box-shadow: 0 16px 32px rgba(15, 23, 42, 0.16);
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px;
+  max-height: 400px;       /* shows ~3–4 category cards */
+  overflow-y: auto;        /* scroll when there are more */
+  scrollbar-width: thin;   /* Firefox */
+}
+
+/* optional: nicer scrollbar on WebKit browsers */
+.leftNavBar::-webkit-scrollbar {
+  width: 6px;
+}
+.leftNavBar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.leftNavBar::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 999px;
+}
+.leftNavBar::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+
+
+.leftNavBar ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.leftNavBar ul li {
+  padding: 10px 12px;
+  background: #ffffff;          /* white base */
+  border: 1px solid #ff8a2b;    /* orange border */
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #ff8a2b;               /* orange text */
+  transition: background 0.2s ease, color 0.2s ease,
+    box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.leftNavBar ul li:hover {
+  background: #ff8a2b;          /* orange on hover */
+  color: #ffffff;               /* white text */
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+  transform: scale(1.02);       /* subtle zoom */
+}
+
+/* category structure from JSX */
+.category-container {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border: 1px solid #ff8a2b;
+  border-radius: 12px;
+  background: #fff7ed;          /* filled light orange */
+}
+
+.category-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #ff8a2b;
+  cursor: pointer;
+  padding: 4px 0 6px;
+}
+
+.category-options {
+  margin-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.category-options button {
+  background: #ffffff;
+  color: #ff8a2b;
+  border: 1px solid #ff8a2b;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  transition: background 0.2s ease, color 0.2s ease,
+    box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.category-options button:hover {
+  background: #ff8a2b;
+  color: #ffffff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transform: scale(1.03);
+}
+
+
+/* ===== RIGHT CONTENT CARD ===== */
+.rightContent {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 340px;
+  padding: 24px 28px 26px;
+  background: #ffffff;
+  color: #111827;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18);
+  border: 1px solid #e5e7eb;
+  text-align: justify;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;         /* lets inner content fill height naturally */
+}
+
+
+.rightContent-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1e293b;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.rightContent-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  height: 3px;
+  width: 0;
+  background: #ff8a2b;
+  transition: width 0.25s ease-out;
+
+}
+
+.rightContent-title:hover::after {
+  width: 100%;
+}
+
+/* About paragraph */
+.contentp {
+  text-align: justify;
+  color: #111827;
+  line-height: 1.7;
+}
+
+/* ===== SEARCH BAR ===== */
+.searchBar {
+  margin: 16px 0 20px;
+  width: 60%;
+}
+
+.searchInput {
+  padding: 10px 14px;
+  width: 100%;
+  font-size: 0.95rem;
+  border-radius: 999px;
+  border: 1px solid #cbd5f5;
+  background: #f9fafb;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.searchInput:focus {
+  border-color: #2563eb;        /* blue accent */
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+  background: #ffffff;
+}
+
+/* ===== DOCUMENTS GRID ===== */
+.documents-view {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.pdfGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.pdfItem {
+  background: #ffffff;          /* white base */
+  padding: 12px 14px;
+  border-radius: 12px;
+  min-width: 220px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  border: 1px solid #ff8a2b;
+  transition: background 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.pdfItem:hover {
+  background: #ff8a2b;          /* orange on hover */
+  border-color: #ff8a2b;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.22);
+  transform: scale(1.02);
+}
+
+.pdfLink {
+  text-decoration: none;
+  color: #ff8a2b;               /* orange text on white */
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.pdfItem:hover .pdfLink {
+  color: #ffffff;               /* white text on orange */
+}
+
+/* ===== ANNOUNCEMENTS – FULL-WIDTH LTR GROUP ===== */
+
+/* outer wrapper spans full rightContent width */
+.announcements-view {
+  margin-top: 10px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  width: 100%;              /* fill rightContent */
+  overflow: hidden;         /* keep animation inside */
+}
+
+/* group that moves along X axis */
+.announcements-scroller {
+  display: block;
+  width: 100%;              /* same width as container */
+  animation: announcements-ltr 18s linear infinite;
+}
+
+/* stacked list: one below another */
+.announcements-scroller ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.announcements-scroller li {
+  margin-bottom: 6px;
+}
+
+/* lightweight announcement lines */
+.announcements-scroller a,
+.announcements-scroller span {
+  display: block;
+  width: 100%;              /* each line spans full width */
+  padding: 4px 0;
+  font-size: 0.85rem;
+  color: #b91c1c;
+  text-decoration: none;
+}
+
+/* r to l scroll for whole stacked block */
+@keyframes announcements-ltr {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);  
+  }
+}
+
+
+/* ===== PDF VIEWER OVERLAY ===== */
+.pdfViewer {
+  width: 92%;
+  height: 700px;
+  position: fixed;
+  bottom: 26px;
+  left: 4%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f9fafb;
+  border: 1.5px solid #2563eb;
+  padding: 10px;
+  z-index: 1000;   /* above header(100) and content(0) */
+  box-shadow: 0 26px 50px rgba(15, 23, 42, 0.35);
+  border-radius: 16px;
+}
+
+
+
+.pdfViewer object {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+/* Back Button */
+.backButton {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  padding: 8px 14px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff8a2b;              /* orange text */
+  background: #ffffff;         /* white base */
+  border-radius: 10px;
+  border: 1px solid #ff8a2b;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease,
+    box-shadow 0.2s ease, transform 0.2s ease;
+  z-index: 10;
+}
+
+.backButton:hover {
+  background: #ff8a2b;         /* orange on hover */
+  color: #ffffff;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+  transform: scale(1.05) rotate(-1deg);
+}
+
+.backButton:focus {
+  outline: none;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .leftNavBar,
+  .rightContent {
+    width: 95%;
+  }
+
+  .pdfViewer {
+    height: 500px;
+    left: 4%;
+    width: 92%;
+  }
+}
+
+@media (max-width: 430px) {
+  .pdfViewer {
+    height: 400px;
+  }
+}
+
+.rightContent-title {
+  font-size: 1.4rem;       /* heading size */
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #1e293b;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}

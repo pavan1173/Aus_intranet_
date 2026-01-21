@@ -1,0 +1,212 @@
+/* HODFacultyData.css */
+/* Reusing styles from HODStudentData.css as base, but ensuring scope */
+
+/* Note: Since the classes are identical to HODStudentData, 
+   we can mostly rely on them if they are globally included or duplicate them here for safety.
+   I will duplicate the critical ones to ensure independence. 
+   Ideally, we'd refactor to shared CSS, but for speed/isolation I'll include rules. */
+
+.hod-data-container {
+    width: 100%;
+}
+
+.hod-data-header {
+    margin-bottom: 25px;
+}
+
+.page-title {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.page-subtitle {
+    font-size: 1rem;
+    color: #64748b;
+}
+
+/* Controls */
+.hod-data-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.data-filters {
+    display: flex;
+    gap: 15px;
+}
+
+.custom-select {
+    padding: 10px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background-color: white;
+    color: #475569;
+    font-size: 0.9rem;
+    min-width: 160px;
+    outline: none;
+    cursor: pointer;
+}
+
+.btn-add-record {
+    background-color: #ff6900;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.2s;
+}
+
+.btn-add-record:hover {
+    background-color: #e65e00;
+}
+
+/* Table */
+.data-table-card {
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.data-table-header {
+    display: flex;
+    background-color: #f8fafc;
+    padding: 18px 24px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.data-table-row {
+    display: flex;
+    align-items: center;
+    padding: 18px 24px;
+    border-bottom: 1px solid #f1f5f9;
+    transition: background-color 0.1s;
+}
+
+.data-table-row:last-child {
+    border-bottom: none;
+}
+
+.data-table-row:hover {
+    background-color: #fcfcfc;
+}
+
+/* Columns */
+.col-id {
+    flex: 1.5;
+}
+
+.col-name {
+    flex: 1.5;
+}
+
+.col-type {
+    flex: 2;
+}
+
+.col-date {
+    flex: 1.5;
+}
+
+.col-actions {
+    flex: 1.5;
+    text-align: right;
+    justify-content: flex-end;
+    display: flex;
+}
+
+.cell-text-bold {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 0.9rem;
+}
+
+.cell-text {
+    color: #334155;
+    font-size: 0.9rem;
+}
+
+.cell-text-light {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.action-buttons {
+    gap: 12px;
+}
+
+.btn-action-view,
+.btn-action-download {
+    background: none;
+    border: none;
+    color: #334155;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.btn-action-view:hover,
+.btn-action-download:hover {
+    color: #0f172a;
+}
+
+/* Table Footer */
+.table-footer {
+    padding: 20px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #f1f5f9;
+}
+
+.showing-text {
+    font-size: 0.85rem;
+    color: #94a3b8;
+}
+
+.pagination-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.btn-page {
+    padding: 6px 14px;
+    border: 1px solid #e2e8f0;
+    background: white;
+    border-radius: 6px;
+    color: #64748b;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-page:hover:not(:disabled) {
+    border-color: #cbd5e1;
+    color: #334155;
+}
+
+.btn-page:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
